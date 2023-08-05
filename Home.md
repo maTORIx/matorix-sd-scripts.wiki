@@ -1,1 +1,1 @@
-Welcome to the matorix-sd-scripts wiki!
+stable diffusionのLoRA学習および、その他PostTrainingに関する情報を備忘録的にまとめておきます。
