@@ -68,5 +68,10 @@ sdxlの場合は`1024,1024`が基本。通常のものの場合は`512,512`。`-
 ## --cache-latents
 latentsをキャッシュする。このオプションを使用すると、学習が少し早くなる。なお、画像増幅(Augumentation)が--flip_augしか使用できなくなるので注意。
 
+## --save_model_as
+`--save_model_as="safetensors"`ほぼ一択。
 
+safetensorsは速くて安全。
+
+ckptは、任意コード実行の脆弱性がある。悪意あるckptを利用すると、コンピュータが危険にさらされる可能性アリ。要注意。
 
