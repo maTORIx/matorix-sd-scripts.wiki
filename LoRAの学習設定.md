@@ -1,12 +1,14 @@
 # はじめに
-sd-scriptsに感謝を。初心者が知りたいことは、大抵[sd-scriptsのREADME](https://github.com/kohya-ss/sd-scripts/blob/main/README-ja.md#%E4%BD%BF%E7%94%A8%E6%B3%95%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)に書いてあります。sd_scriptsを使い込んでいきたい方は、ここを見るとけっこう解決します。
+sd-scriptsに感謝を。初心者が知りたいことは、大抵sd-scriptsの[README](https://github.com/kohya-ss/sd-scripts/blob/main/README-ja.md#%E4%BD%BF%E7%94%A8%E6%B3%95%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)に書いてあります。sd_scriptsを使い込んでいきたい方は、ここを見るとけっこう解決します。
 
-また、学習するためのpythonコードに--helpオプションをつけることで、そのオプションの役割を知ることができます。たとえば、
+また、学習するためのpythonコードに--helpオプションをつけることで、そのオプションの役割を知ることができる。たとえば、
 ```
 cd sd-scripts
 ./venv/Scripts/python.exe train_network.py --help
 ```
-(少し特殊な感じで書いてますが)こんな感じです。詰まったらぜひ、参考にしてください。
+(少し特殊な感じで書いてる)。
+
+詰まったらぜひ、ご参考のほど。
 
 # ハイパーパラメータ
 
@@ -49,10 +51,15 @@ Epochで指定する場合は、データセットを何周するかでstep数�
 ネットワークの種類や学習する画像の枚数によって推奨値は変わるが、通常12000stepもあればかなり高精度のものが作れる。少ない場合は数百で済むらしい。情報求ム。
 
 ## --no-half-vae
-`NaN detected in latents`というエラーメッセージが出てきたりとか、生成したサンプルが全部真っ黒になっているとき、vaeを半精度にしない`--no-half-vae`オプションを設定すると学習が正常に行われるようになりました。
+sd-scriptsで`NaN detected in latents`というエラーメッセージが出てきたりとか、生成したサンプルが全部真っ黒になっているとき、vaeを半精度にしない`--no-half-vae`オプションを設定すると学習が正常に行われるようになった。SDXLで発生する。
 
 ## --vae
-学習の際には、vaeが指定できます。
+学習の際には、vaeが指定できる。
+
+## --sdpa
+torch 2.0を使用している場合は、このオプションを使うと学習速度がけっこう向上する。
+UIではtorch 2.0のチェックボックスにチェックすると使用可能。
+
 
 
 
