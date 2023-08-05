@@ -1,3 +1,13 @@
+# はじめに
+sd-scriptsに感謝を。初心者が知りたいことは、大抵[sd-scriptsのREADME](https://github.com/kohya-ss/sd-scripts/blob/main/README-ja.md#%E4%BD%BF%E7%94%A8%E6%B3%95%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)に書いてあります。sd_scriptsを使い込んでいきたい方は、ここを見るとけっこう解決します。
+
+また、学習するためのpythonコードに--helpオプションをつけることで、そのオプションの役割を知ることができます。たとえば、
+```
+cd sd-scripts
+./venv/Scripts/python.exe train_network.py --help
+```
+(少し特殊な感じで書いてますが)こんな感じです。詰まったらぜひ、参考にしてください。
+
 # ハイパーパラメータ
 
 **ハイパーパラメータとは**
@@ -37,6 +47,12 @@ Adamは軽くて学習も早い。が、過学習しがち。
 Epochで指定する場合は、データセットを何周するかでstep数が変わる。`images_count / batch_size * epoch = steps`となる。
 
 ネットワークの種類や学習する画像の枚数によって推奨値は変わるが、通常12000stepもあればかなり高精度のものが作れる。少ない場合は数百で済むらしい。情報求ム。
+
+## --no-half-vae
+`NaN detected in latents`というエラーメッセージが出てきたりとか、生成したサンプルが全部真っ黒になっているとき、vaeを半精度にしない`--no-half-vae`オプションを設定すると学習が正常に行われるようになりました。
+
+## --vae
+学習の際には、vaeが指定できます。
 
 
 
