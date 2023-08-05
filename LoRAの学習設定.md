@@ -1,14 +1,11 @@
 # はじめに
-sd-scriptsに感謝を。初心者が知りたいことは、大抵sd-scriptsの[README](https://github.com/kohya-ss/sd-scripts/blob/main/README-ja.md#%E4%BD%BF%E7%94%A8%E6%B3%95%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)に書いてあります。sd_scriptsを使い込んでいきたい方は、ここを見るとけっこう解決します。
+sd-scriptsに感謝を。初心者が知りたいことは、大抵sd-scriptsの[README](https://github.com/kohya-ss/sd-scripts/blob/main/README-ja.md#%E4%BD%BF%E7%94%A8%E6%B3%95%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)に書いてある。
 
-また、学習するためのpythonコードに--helpオプションをつけることで、そのオプションの役割を知ることができる。たとえば、
+また、学習するためのpythonコードに--helpオプションをつけることで、そのオプションの役割を知ることができる。たとえば、以下のようになる。
 ```
 cd sd-scripts
 ./venv/Scripts/python.exe train_network.py --help
 ```
-(少し特殊な感じで書いてる)。
-
-詰まったらぜひ、ご参考のほど。
 
 # ハイパーパラメータ
 
