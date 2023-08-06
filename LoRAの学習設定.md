@@ -62,7 +62,9 @@ torch 2.0を使用している場合は、このオプションを使うと学�
 UIではtorch 2.0のチェックボックスにチェックすると使用可能。
 
 ## --resolution
-sdxlの場合は`1024,1024`が基本。通常のものの場合は`512,512`。`--resolution="1024,1024"`みたいな感じで使える。
+sdxlの場合は`1024,1024`が基本。通常のものの場合は`512`。`--resolution="1024"`みたいな感じで使える。
+
+縦長や横長にもすることができる。詳しくは、[ここ](https://github.com/kohya-ss/sd-scripts/blob/cf8021020f82398b3338019b72e15fe293863be6/docs/train_README-ja.md#step-2-%E8%A8%AD%E5%AE%9A%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E3%81%AE%E8%A8%98%E8%BF%B0)に
 
 ## --cache-latents
 latentsをキャッシュする。このオプションを使用すると、学習が少し早くなる。なお、画像増幅(Augumentation)が--flip_augしか使用できなくなるので注意。
