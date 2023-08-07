@@ -20,3 +20,6 @@ git checkout dev
 [参考](https://github.com/AUTOMATIC1111/stable-diffusion-webui/issues/12165)
 
 なお、SD1.5系でも特定のextentionにより同様のエラーが発生している模様。
+
+## Hypernetworkの学習が動作しない
+SDXLは現在(2023/08/07)未対応の模様。
