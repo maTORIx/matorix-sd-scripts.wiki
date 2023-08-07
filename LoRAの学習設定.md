@@ -1,5 +1,5 @@
 # はじめに
-sd-scriptsに感謝を。初心者が知りたいことのほとんどは、sd-scriptsの[README](https://github.com/kohya-ss/sd-scripts/blob/main/README-ja.md#%E4%BD%BF%E7%94%A8%E6%B3%95%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)に書かれている。
+sd-scriptsに感謝します。初心者が知りたいことのほとんどは、sd-scriptsの[README](https://github.com/kohya-ss/sd-scripts/blob/main/README-ja.md#%E4%BD%BF%E7%94%A8%E6%B3%95%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)に書かれている。
 
 また、学習するためのpythonコードに--helpオプションをつけることで、そのオプションの役割を知ることができる。たとえば、以下のようになる。
 ```
