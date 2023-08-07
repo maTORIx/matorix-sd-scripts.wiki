@@ -26,3 +26,11 @@ devブランチを使用するため、ほかに予期せぬバグが発生し�
 
 ## Hypernetworkの学習が動作しない
 SDXLは現在(2023/08/07)未対応の模様。
+
+## 人体が二重に描写されてしまう
+
+生成画像が正方形ではない場合に発生しやすい。
+
+https://www.reddit.com/r/StableDiffusion/comments/15c3rf6/sdxl_resolution_cheat_sheet/
+
+上記のResolutionCheatSheetを参考にするとよい
