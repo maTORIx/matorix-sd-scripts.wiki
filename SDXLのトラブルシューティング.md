@@ -15,6 +15,8 @@ git checkout dev
 ```
 こんな感じで動かせば、動作する。
 
+(devブランチを使用するため、ほかに予期せぬバグが発生してしまう可能性がある。戻したいときは`git checkout master`で復帰可能。)
+
 [参考](https://github.com/AUTOMATIC1111/stable-diffusion-webui/issues/12165)
 
 なお、SD1.5系でも特定のextentionにより同様のエラーが発生している模様。
