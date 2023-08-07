@@ -1,4 +1,4 @@
-# トラブル
+# AUTOMATIC1111/webuiトラブル
 ## Embeddingsが認識されない。
 ```
 AssertionError: embedding file has multiple terms in it
