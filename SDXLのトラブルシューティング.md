@@ -1,4 +1,4 @@
-# AUTOMATIC1111/webuiトラブル
+# AUTOMATIC1111/stable-diffusion-webui
 ## Embeddingsが認識されない。
 ```
 AssertionError: embedding file has multiple terms in it
