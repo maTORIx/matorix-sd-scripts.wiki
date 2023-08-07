@@ -15,7 +15,10 @@ git checkout dev
 ```
 こんな感じで動かせば、動作する。
 
-(devブランチを使用するため、ほかに予期せぬバグが発生してしまう可能性がある。戻したいときは`git checkout master`で復帰可能。)
+devブランチを使用するため、ほかに予期せぬバグが発生してしまう可能性がある。戻したいときは`git checkout master`で復帰可能。
+
+自分が使用したのは`5a38a9c0eea7f8c77585fcb97c51bf0e103e706e`
+
 
 [参考](https://github.com/AUTOMATIC1111/stable-diffusion-webui/issues/12165)
 
