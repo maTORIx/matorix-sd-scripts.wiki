@@ -20,8 +20,6 @@ AdaFactorまたはDAdaptaionなどのOptimizerを用いることで、自動的�
 
 (なお、DAdaptationのlr推奨値は1.0)
 
-なお、Adamも十分性能の高いOptimizerであり、メモリ消費が少ない・学習が速く進むなどの利点がある。いちど小さなstepsとAdamで試した後に、Adafactorで高stepの学習を回して本格的にLoRAを作るという方針もアリ。
-
 ## Network
 sd-scriptsのNetworkに関しては、本家を見るとよい。
 [sd-scripts 学習できるLoRAの種類](https://github.com/kohya-ss/sd-scripts/blob/main/docs/train_network_README-ja.md#%E5%AD%A6%E7%BF%92%E3%81%A7%E3%81%8D%E3%82%8Blora%E3%81%AE%E7%A8%AE%E9%A1%9E)
@@ -39,7 +37,7 @@ DyLoRAを使用すれば、適切なdim(パラメータ数)を自動的に設定
 
 DAdaptationも、AdaFactorと同様に学習率の調整を行ってくれる。こちらは、lr_schedulerを設定できる利点がある。なお、DyLoRAには対応していない。
 
-Adamは軽くて学習も早い。が、過学習しがち。
+AdamはAdafactorより下に見られがちであるが十分性能の高いOptimizerであり、メモリ消費が少ない・学習が速く進むなどの利点がある。また、性能的には必要十分である場合のほうが多いように見受けられる。収束が速いのでいちど小さなstepsとAdamで試した後に、Adafactorで高stepの学習を回して本格的にLoRAを作るという方針もアリ。
 
 ## lr_scheduler
 ステップ数を重ねていくごとにlrをどのように設定するかについての値。デフォルトはconstantで定数。ずっと同じである。おすすめはcosine_with_restarts。学習終盤につれてlrが下がるほうが、最終的な細かいディティールなども考慮してくれる分良い調整が行われているように見受けられる。
