@@ -76,6 +76,8 @@ lossが下がらないということは、それ以上学習を進めても性�
 
 sd_scriptsの場合、`--logging_dir`を設定することでtensorboardでログを確認することができる。一度確認してみるとsteps/epochs調整の参考になると考えられる。
 
+https://github.com/kohya-ss/sd-scripts/blob/cf8021020f82398b3338019b72e15fe293863be6/docs/train_README-ja.md#%E5%AD%A6%E7%BF%92%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E8%A8%AD%E5%AE%9A
+
 # その他オプション系
 
 ## --no-half-vae
